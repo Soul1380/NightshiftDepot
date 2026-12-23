@@ -2,7 +2,7 @@
 
 把文件拖进工厂，按扩展名和文件名前缀自动分到电脑上的真实文件夹。可以观看打包和入库动画，也可以立即归档。
 
-**[下载 Windows x64 安装包](https://github.com/Soul1380/NightshiftDepot/releases/download/v1.9.1/NightshiftDepot-Setup-1.9.1-x64.exe)**　·　[查看最新版本与校验值](https://github.com/Soul1380/NightshiftDepot/releases/latest)
+**[下载 Windows x64 安装包](https://github.com/Soul1380/NightshiftDepot/releases/download/v1.9.2/NightshiftDepot-Setup-1.9.2-x64.exe)**　·　[查看最新版本与校验值](https://github.com/Soul1380/NightshiftDepot/releases/latest)
 
 ## 第一次使用
 
